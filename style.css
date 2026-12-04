@@ -1441,3 +1441,69 @@ footer {
         font-size: 30px;
     }
 }
+
+/* EXPLORE CAREER POSSIBILITIES - CARD DESIGN */
+
+#careers .career-card,
+.career-card {
+    background: #34383D;
+    color: #FFFFFF;
+    border: 1px solid #F47B35;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease;
+}
+
+#careers .career-card h3,
+.career-card h3 {
+    color: #F47B35;
+}
+
+#careers .career-card p,
+.career-card p {
+    color: #F1F1F1;
+}
+
+#careers .career-card:hover,
+.career-card:hover {
+    transform: translateY(-5px);
+    border-color: #FF9A5C;
+    box-shadow: 0 8px 20px rgba(244, 123, 53, 0.2);
+}
+
+
+
+/* POPULAR CAREER FIELDS - DARK CARDS */
+
+.career-container .career-card {
+    background-color: #34383D !important;
+    color: #FFFFFF !important;
+    border: 1px solid #F47B35;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: 0.3s ease;
+}
+
+.career-container .career-card h3 {
+    color: #F47B35 !important;
+}
+
+.career-container .career-card p {
+    color: #F1F1F1 !important;
+}
+
+.career-container .career-card strong {
+    color: #F47B35 !important;
+}
+
+.career-container .career-card .card-category {
+    color: #F47B35 !important;
+}
+
+.career-container .career-card:hover {
+    transform: translateY(-5px);
+    border-color: #FF9A5C;
+    box-shadow: 0 8px 20px rgba(244, 123, 53, 0.2);
+}
