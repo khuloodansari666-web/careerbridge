@@ -1,0 +1,1443 @@
+
+/* ==========================================
+   CAREERBRIDGE - CHARCOAL & ORANGE THEME
+========================================== */
+
+/* 1. GLOBAL STYLING */
+
+:root {
+    --charcoal: #202124;
+    --slate: #34383D;
+    --orange: #F47B35;
+    --orange-dark: #D96122;
+    --light-orange: #FCE8DC;
+    --cream: #F7F5F2;
+    --white: #FFFFFF;
+    --text: #343434;
+    --muted: #777777;
+    --border: #E8E4DF;
+    --shadow: 0 8px 25px rgba(32, 33, 36, 0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+section {
+    padding: 65px 8%;
+}
+
+h1, h2, h3 {
+    color: var(--charcoal);
+}
+
+
+/* 2. NAVIGATION BAR */
+
+header {
+    background: var(--charcoal);
+    padding: 18px 6%;
+    width: 100%;
+    position: relative;
+    z-index: 10;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    width: 100%;
+}
+
+header nav h2 {
+    color: var(--white);
+    font-size: 29px;
+    white-space: nowrap;
+}
+
+.brand-dot {
+    color: var(--orange);
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    flex: 1;
+}
+
+header nav ul li {
+    white-space: nowrap;
+}
+
+header nav ul li a {
+    color: #E8E8E8;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+header nav ul li a:hover {
+    color: var(--orange);
+}
+
+header nav button,
+.nav-button {
+    background: var(--orange);
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 11px 24px;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+header nav button:hover,
+.nav-button:hover {
+    background: var(--orange-dark);
+    transform: translateY(-2px);
+}
+
+
+/* 3. COMMON BUTTONS */
+
+.btn,
+button {
+    display: inline-block;
+    background: var(--orange);
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover,
+button:hover {
+    background: var(--orange-dark);
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    display: inline-block;
+    background: transparent;
+    color: var(--charcoal);
+    border: 1px solid #BEBBB6;
+    padding: 12px 24px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.secondary-btn:hover {
+    background: var(--charcoal);
+    color: white;
+}
+
+
+/* 4. HOME PAGE - HERO SECTION */
+
+#home.hero-section {
+    min-height: 600px;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 50px;
+    padding: 75px 8%;
+    text-align: left;
+    background: var(--cream);
+}
+
+.hero-content {
+    max-width: 590px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--orange-dark);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+.hero-content h1 {
+    font-size: clamp(38px, 4.5vw, 57px);
+    line-height: 1.17;
+    margin-bottom: 22px;
+    letter-spacing: -1.5px;
+}
+
+.hero-content h1 span {
+    color: var(--orange);
+    display: block;
+}
+
+.hero-content > p {
+    font-size: 17px;
+    line-height: 1.9;
+    color: var(--muted);
+    margin-bottom: 28px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+}
+
+.hero-note {
+    margin-top: 27px;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.hero-note span {
+    color: var(--orange);
+    margin-right: 6px;
+}
+
+
+/* 5. HERO DASHBOARD */
+
+.hero-visual {
+    position: relative;
+    min-height: 440px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.visual-circle {
+    position: absolute;
+    width: 360px;
+    height: 360px;
+    background: linear-gradient(135deg, #FAD7C3, #E7E3DE);
+    border-radius: 50%;
+}
+
+.career-dashboard {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 410px;
+    background: white;
+    padding: 27px;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+
+.dashboard-heading {
+    display: flex;
+    gap: 9px;
+    align-items: center;
+    color: var(--orange-dark);
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.dashboard-heading span:first-child {
+    font-size: 23px;
+}
+
+.career-dashboard > h3 {
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.dashboard-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 10px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 11px;
+}
+
+.dashboard-icon {
+    width: 39px;
+    height: 39px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.purple-icon,
+.pink-icon,
+.green-icon {
+    background: var(--light-orange);
+    color: var(--orange-dark);
+}
+
+.dashboard-item div {
+    flex: 1;
+}
+
+.dashboard-item strong,
+.dashboard-item small {
+    display: block;
+}
+
+.dashboard-item strong {
+    font-size: 13px;
+    color: var(--charcoal);
+}
+
+.dashboard-item small {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.dashboard-item .arrow {
+    color: var(--orange);
+    font-size: 19px;
+}
+
+.dashboard-footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 17px;
+}
+
+.floating-card {
+    position: absolute;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    padding: 12px 16px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.top-card {
+    top: 12px;
+    right: -5px;
+}
+
+.bottom-card {
+    bottom: 8px;
+    left: -10px;
+}
+
+.visual-icon {
+    font-size: 23px;
+    color: var(--orange);
+}
+
+.floating-card strong,
+.floating-card small {
+    display: block;
+}
+
+.floating-card strong {
+    font-size: 12px;
+}
+
+.floating-card small {
+    font-size: 10px;
+    color: var(--muted);
+}
+
+
+/* 6. SECTION HEADINGS */
+
+.section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 43px;
+}
+
+.section-heading h2 {
+    font-size: clamp(27px, 3vw, 35px);
+    margin-bottom: 13px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+/* 7. QUIZ BANNER */
+
+#quiz.quiz-banner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    background: var(--charcoal);
+    padding: 48px 8%;
+    text-align: left;
+}
+
+.quiz-banner h2 {
+    color: white;
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.quiz-banner p {
+    color: #D0D0D0;
+    max-width: 650px;
+}
+
+.quiz-banner-button {
+    flex-shrink: 0;
+}
+
+
+/* 8. CAREER CARDS */
+
+#careers.career-section {
+    background: var(--cream);
+    text-align: center;
+}
+
+.career-container,
+.career-list,
+.roadmap-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.career-section .career-card,
+.career-card,
+.roadmap-card {
+    flex: 1 1 220px;
+    max-width: 280px;
+    width: 250px;
+    background: white;
+    padding: 27px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    text-align: left;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.career-card:hover,
+.roadmap-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--orange);
+    box-shadow: 0 12px 28px rgba(32, 33, 36, 0.13);
+}
+
+.card-icon {
+    width: 53px;
+    height: 53px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: var(--light-orange);
+    color: var(--orange-dark);
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.purple-card-icon,
+.pink-card-icon,
+.green-card-icon,
+.yellow-card-icon {
+    background: var(--light-orange);
+    color: var(--orange-dark);
+}
+
+.card-category {
+    display: block;
+    color: var(--orange-dark);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.career-card h3,
+.roadmap-card h3 {
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.career-card p,
+.roadmap-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.card-link {
+    color: var(--orange-dark);
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.card-link:hover {
+    color: var(--charcoal);
+}
+
+
+/* 9. SKILLS AND ROADMAP BANNER */
+
+#skills.roadmap-banner {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 50px;
+    background: #ECE9E4;
+    text-align: left;
+    padding: 75px 9%;
+}
+
+.roadmap-content h2 {
+    font-size: 34px;
+    margin-bottom: 17px;
+}
+
+.roadmap-content p {
+    color: var(--muted);
+    margin-bottom: 25px;
+    line-height: 1.9;
+}
+
+.roadmap-visual {
+    background: white;
+    padding: 27px;
+    border-radius: 17px;
+    box-shadow: var(--shadow);
+}
+
+.roadmap-step {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    position: relative;
+    padding-left: 55px;
+}
+
+.roadmap-step > span {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 39px;
+    height: 39px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--light-orange);
+    color: var(--orange-dark);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.roadmap-step strong {
+    color: var(--charcoal);
+    font-size: 15px;
+}
+
+.roadmap-step small {
+    color: var(--muted);
+}
+
+.roadmap-line {
+    height: 22px;
+    width: 2px;
+    background: #E9B99B;
+    margin: 5px 0 5px 18px;
+}
+
+
+/* 10. HOW IT WORKS */
+
+#about.how-section {
+    background: var(--cream);
+}
+
+.steps-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1050px;
+    margin: auto;
+}
+
+.step-card {
+    position: relative;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.step-card:hover {
+    transform: translateY(-7px);
+}
+
+.step-number {
+    position: absolute;
+    top: 20px;
+    right: 22px;
+    color: #E9B99B;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.step-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: var(--light-orange);
+    color: var(--orange-dark);
+    font-size: 25px;
+    margin-bottom: 23px;
+}
+
+.step-card h3 {
+    font-size: 19px;
+    margin-bottom: 11px;
+}
+
+.step-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+
+/* 11. FINAL CALL TO ACTION */
+
+.final-cta {
+    text-align: center;
+    padding: 75px 8%;
+    background: var(--light-orange);
+}
+
+.final-cta h2 {
+    font-size: 34px;
+    margin-bottom: 14px;
+}
+
+.final-cta p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    color: var(--muted);
+}
+
+
+/* 12. CAREERS, ROADMAP, QUIZ AND ABOUT INTRO */
+
+#career-intro,
+#roadmap-intro,
+#quiz-intro,
+#about-intro {
+    text-align: center;
+    background: var(--charcoal);
+    padding: 65px 8%;
+}
+
+#career-intro h1,
+#roadmap-intro h1,
+#quiz-intro h1,
+#about-intro h1 {
+    color: white;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+#career-intro p,
+#roadmap-intro p,
+#quiz-intro p,
+#about-intro p {
+    max-width: 750px;
+    margin: auto;
+    color: #D0D0D0;
+    font-size: 17px;
+}
+
+#career-list {
+    text-align: center;
+}
+
+#career-list h2,
+#roadmaps h2 {
+    margin-bottom: 30px;
+}
+
+
+/* 13. QUIZ PAGE */
+
+#career-quiz {
+    padding: 50px 8%;
+    background: var(--cream);
+}
+
+#career-quiz > h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#careerForm {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+}
+
+.question {
+    background: var(--cream);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    border: 1px solid var(--border);
+}
+
+.question h3 {
+    margin-bottom: 12px;
+}
+
+.question label {
+    display: block;
+    margin: 12px 0;
+    cursor: pointer;
+    color: var(--text);
+}
+
+.question input {
+    margin-right: 8px;
+    accent-color: var(--orange);
+}
+
+#careerForm button {
+    margin-top: 10px;
+}
+
+
+/* 14. QUIZ RESULT */
+
+#result {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 28px;
+    background: var(--light-orange);
+    border: 1px solid #F2C5A9;
+    border-radius: 16px;
+    text-align: center;
+}
+
+#result h2 {
+    margin-bottom: 15px;
+}
+
+#result h3 {
+    margin: 12px 0;
+}
+
+#result p {
+    margin-bottom: 12px;
+}
+
+
+/* 15. ROADMAP PAGE */
+
+#roadmaps {
+    text-align: center;
+    background: var(--cream);
+}
+
+.roadmap-card {
+    width: 280px;
+    text-align: left;
+}
+
+.roadmap-card h3 {
+    text-align: center;
+}
+
+
+/* 16. ABOUT PAGE */
+
+#mission,
+#problem,
+#objectives {
+    text-align: center;
+}
+
+#mission {
+    background: #ECE9E4;
+}
+
+#mission p,
+#problem p {
+    max-width: 750px;
+    margin: 15px auto;
+    color: var(--muted);
+}
+
+#objectives ul {
+    max-width: 650px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+#objectives li {
+    margin-bottom: 10px;
+}
+
+
+/* 17. FOOTER */
+
+footer {
+    background: var(--charcoal);
+    color: white;
+    text-align: center;
+    padding: 42px 8%;
+    margin-top: 0;
+}
+
+footer h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+footer p {
+    margin: 8px 0;
+    color: #C8C8C8;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 23px 0;
+}
+
+.footer-links a {
+    color: #E8E8E8;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.footer-links a:hover {
+    color: var(--orange);
+}
+
+.copyright {
+    border-top: 1px solid #484848;
+    padding-top: 18px;
+    margin-top: 20px;
+}
+
+
+/* 18. RESPONSIVE DESIGN */
+
+@media screen and (max-width: 900px) {
+
+    #home.hero-section {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding-top: 65px;
+    }
+
+    .hero-content {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        width: 100%;
+        max-width: 500px;
+        margin: auto;
+    }
+
+    #skills.roadmap-banner {
+        grid-template-columns: 1fr;
+    }
+
+    #quiz.quiz-banner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    header nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    header nav ul {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    header nav ul li a {
+        font-size: 14px;
+    }
+
+    .steps-container {
+        grid-template-columns: 1fr;
+    }
+
+    .career-card,
+    .roadmap-card {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .floating-card {
+        display: none;
+    }
+
+    .visual-circle {
+        width: 290px;
+        height: 290px;
+    }
+
+    .career-dashboard {
+        padding: 20px;
+    }
+
+    .roadmap-content h2,
+    .final-cta h2 {
+        font-size: 28px;
+    }
+
+    #career-intro h1,
+    #roadmap-intro h1,
+    #quiz-intro h1,
+    #about-intro h1 {
+        font-size: 28px;
+    }
+
+    section {
+        padding: 45px 5%;
+    }
+
+    #careerForm {
+        padding: 20px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    #home.hero-section {
+        padding: 55px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-buttons a {
+        text-align: center;
+    }
+
+    .hero-visual {
+        min-height: 370px;
+    }
+
+    .career-dashboard {
+        padding: 16px;
+    }
+
+    .dashboard-item {
+        gap: 8px;
+    }
+
+    .dashboard-item strong {
+        font-size: 11px;
+    }
+
+    .quiz-banner h2 {
+        font-size: 25px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+}
+
+
+
+/* Career Page - Balanced Card Layout */
+
+#career-list .career-container {
+    max-width: 950px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    align-items: stretch;
+}
+
+#career-list .career-card {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Mobile Responsive */
+@media (max-width: 650px) {
+    #career-list .career-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+
+
+/* Roadmaps Page - Balanced Layout */
+
+#roadmaps .roadmap-container {
+    max-width: 950px;
+    margin: 40px auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    align-items: stretch;
+}
+
+#roadmaps .roadmap-card {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+#roadmaps .roadmap-card h3 {
+    color: var(--charcoal);
+    margin-bottom: 15px;
+}
+
+#roadmaps .roadmap-card h4 {
+    color: var(--orange-dark);
+    margin-top: 20px;
+}
+
+#roadmaps .roadmap-card ol {
+    padding-left: 22px;
+    line-height: 2;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 650px) {
+    #roadmaps .roadmap-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+
+
+
+/* ==========================================
+   CAREERBRIDGE - MIXED DARK & ORANGE THEME
+   ========================================== */
+
+/* MAIN WEBSITE BACKGROUND */
+
+body {
+    background: var(--charcoal);
+    color: #F1F1F1;
+}
+
+h1, h2, h3, h4 {
+    color: #FFFFFF;
+}
+
+/* COMMON SECTIONS */
+
+#home.hero-section,
+#careers.career-section,
+#career-list,
+#career-quiz,
+#roadmaps,
+#about.how-section,
+.final-cta {
+    background: var(--charcoal);
+}
+
+/* HOME PAGE */
+
+.hero-content h1,
+.hero-content h2 {
+    color: #FFFFFF;
+}
+
+.hero-content > p,
+.hero-note {
+    color: #D0D0D0;
+}
+
+.secondary-btn {
+    color: #FFFFFF;
+    border-color: #777777;
+}
+
+.secondary-btn:hover {
+    background: var(--orange);
+    border-color: var(--orange);
+    color: #FFFFFF;
+}
+
+/* DASHBOARD */
+
+.career-dashboard,
+.floating-card {
+    background: var(--slate);
+    color: #FFFFFF;
+    border: 1px solid #50545A;
+}
+
+.career-dashboard h3,
+.dashboard-item strong,
+.floating-card strong {
+    color: #FFFFFF;
+}
+
+.dashboard-item {
+    background: #292C30;
+    border-color: #50545A;
+}
+
+.dashboard-item small,
+.dashboard-footer,
+.floating-card small {
+    color: #C4C4C4;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading h2 {
+    color: #FFFFFF;
+}
+
+.section-heading p {
+    color: #C4C4C4;
+}
+
+.eyebrow,
+.card-category {
+    color: var(--orange);
+}
+
+/* QUIZ BANNER */
+
+#quiz.quiz-banner {
+    background: var(--slate);
+    border-top: 1px solid #50545A;
+    border-bottom: 1px solid #50545A;
+}
+
+/* CAREER AND ROADMAP CARDS */
+
+.career-card,
+.roadmap-card,
+.step-card {
+    background: var(--slate);
+    border: 1px solid #50545A;
+    color: #FFFFFF;
+}
+
+.career-card h3,
+.roadmap-card h3,
+.step-card h3 {
+    color: #FFFFFF;
+}
+
+.career-card p,
+.roadmap-card p,
+.step-card p {
+    color: #D0D0D0;
+}
+
+.career-card:hover,
+.roadmap-card:hover {
+    border-color: var(--orange);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+/* ICON BACKGROUNDS */
+
+.card-icon,
+.step-icon,
+.dashboard-icon {
+    background: #49372E;
+    color: var(--orange);
+}
+
+.step-number {
+    color: var(--orange);
+}
+
+/* ROADMAP BANNER */
+
+#skills.roadmap-banner {
+    background: var(--slate);
+}
+
+.roadmap-content h2 {
+    color: #FFFFFF;
+}
+
+.roadmap-content p {
+    color: #D0D0D0;
+}
+
+.roadmap-visual {
+    background: #292C30;
+    border: 1px solid #50545A;
+}
+
+.roadmap-step strong {
+    color: #FFFFFF;
+}
+
+.roadmap-step small {
+    color: #C4C4C4;
+}
+
+/* FINAL CALL TO ACTION */
+
+.final-cta {
+    background: var(--slate);
+}
+
+.final-cta h2 {
+    color: #FFFFFF;
+}
+
+.final-cta p {
+    color: #D0D0D0;
+}
+
+/* INTRODUCTION SECTIONS */
+
+#career-intro,
+#roadmap-intro,
+#quiz-intro,
+#about-intro {
+    background: var(--charcoal);
+}
+
+#career-intro h1,
+#roadmap-intro h1,
+#quiz-intro h1,
+#about-intro h1 {
+    color: #FFFFFF;
+}
+
+/* QUIZ FORM */
+
+#career-quiz {
+    background: var(--charcoal);
+}
+
+#career-quiz > h2 {
+    color: #FFFFFF;
+}
+
+#careerForm {
+    background: var(--slate);
+    border: 1px solid #50545A;
+}
+
+.question {
+    background: #292C30;
+    border-color: #50545A;
+}
+
+.question h3,
+.question label {
+    color: #FFFFFF;
+}
+
+/* QUIZ RESULT */
+
+#result {
+    background: #49372E;
+    border: 1px solid var(--orange-dark);
+    color: #FFFFFF;
+}
+
+#result h2,
+#result h3 {
+    color: #FFFFFF;
+}
+
+#result p {
+    color: #E0E0E0;
+}
+
+/* ABOUT PAGE */
+
+#mission,
+#problem,
+#objectives {
+    background: var(--charcoal);
+    color: #FFFFFF;
+}
+
+#mission p,
+#problem p {
+    color: #D0D0D0;
+}
+
+#objectives li {
+    color: #D0D0D0;
+}
+
+/* FOOTER */
+
+footer {
+    background: #17181A;
+    border-top: 1px solid #414449;
+}
+
+/* ORANGE HIGHLIGHTS */
+
+.card-link,
+.visual-icon,
+.dashboard-item .arrow {
+    color: var(--orange);
+}
+
+/* RESPONSIVE TEXT VISIBILITY */
+
+@media screen and (max-width: 768px) {
+    .career-card,
+    .roadmap-card,
+    .step-card {
+        background: var(--slate);
+    }
+}
+
+/* ABOUT US PAGE */
+
+#about-intro {
+    background: var(--charcoal);
+    color: var(--white);
+    text-align: center;
+    padding: 80px 20px;
+}
+
+#about-intro h1 {
+    color: var(--orange);
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+#about-intro p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+    color: #F1F1F1;
+}
+
+#mission,
+#problem,
+#objectives {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 35px;
+    background: var(--white);
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+}
+
+#mission h2,
+#problem h2,
+#objectives h2 {
+    color: var(--charcoal);
+    margin-bottom: 15px;
+}
+
+#mission p,
+#problem p {
+    color: var(--text);
+    line-height: 1.8;
+}
+
+#objectives ul {
+    padding-left: 25px;
+    line-height: 2;
+    color: #202124;
+}
+
+#objectives ul li {
+    color: #202124 !important;
+}
+
+#objectives li::marker {
+    color: var(--orange);
+}
+
+@media (max-width: 650px) {
+    #mission,
+    #problem,
+    #objectives {
+        margin: 20px 15px;
+        padding: 25px;
+    }
+
+    #about-intro h1 {
+        font-size: 30px;
+    }
+}

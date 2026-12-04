@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Career Quiz - CareerBridge</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <header>
+        <nav>
+            <h2>CareerBridge</h2>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="careers.html">Explore Careers</a></li>
+                <li><a href="quiz.html">Career Quiz</a></li>
+                <li><a href="index.html#about">About Us</a></li>
+            </ul>
+
+            <button type="button">Login</button>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- QUIZ INTRODUCTION -->
+        <section id="quiz-intro">
+
+            <h1>Discover Your Career Path</h1>
+
+            <p>
+                Answer these simple questions about your interests,
+                favourite activities and learning preferences.
+                Let's explore which career paths may suit you!
+            </p>
+
+        </section>
+
+
+        <!-- CAREER QUIZ FORM -->
+        <section id="career-quiz">
+
+            <h2>Career Interest Quiz</h2>
+
+            <form id="careerForm">
+
+                <!-- QUESTION 1 -->
+                <div class="question">
+
+                    <h3>1. What type of activity do you enjoy most?</h3>
+
+                    <label>
+                        <input type="radio" name="interest" value="coding">
+                        Coding and creating websites
+                    </label>
+
+                    <label>
+                        <input type="radio" name="interest" value="data">
+                        Working with numbers and data
+                    </label>
+
+                    <label>
+                        <input type="radio" name="interest" value="ai">
+                        Exploring new technologies
+                    </label>
+
+                    <label>
+                        <input type="radio" name="interest" value="design">
+                        Designing and creating visuals
+                    </label>
+
+                </div>
+
+
+                <!-- QUESTION 2 -->
+                <div class="question">
+
+                    <h3>2. Which skill would you like to develop?</h3>
+
+                    <label>
+                        <input type="radio" name="skill" value="web">
+                        Web Development
+                    </label>
+
+                    <label>
+                        <input type="radio" name="skill" value="analytics">
+                        Data Analytics
+                    </label>
+
+                    <label>
+                        <input type="radio" name="skill" value="ai">
+                        Artificial Intelligence
+                    </label>
+
+                    <label>
+                        <input type="radio" name="skill" value="design">
+                        Graphic Designing
+                    </label>
+
+                </div>
+
+
+                <!-- QUESTION 3 -->
+                <div class="question">
+
+                    <h3>3. How do you prefer to learn?</h3>
+
+                    <label>
+                        <input type="radio" name="learning" value="practical">
+                        By doing practical projects
+                    </label>
+
+                    <label>
+                        <input type="radio" name="learning" value="theory">
+                        By reading and understanding concepts
+                    </label>
+
+                    <label>
+                        <input type="radio" name="learning" value="video">
+                        Through videos and tutorials
+                    </label>
+
+                </div>
+
+
+                <!-- QUESTION 4 -->
+                <div class="question">
+
+                    <h3>4. What is your main career goal?</h3>
+
+                    <label>
+                        <input type="radio" name="goal" value="job">
+                        Getting a job
+                    </label>
+
+                    <label>
+                        <input type="radio" name="goal" value="freelancing">
+                        Working as a freelancer
+                    </label>
+
+                    <label>
+                        <input type="radio" name="goal" value="business">
+                        Starting my own business
+                    </label>
+
+                </div>
+
+
+                <button type="submit">Submit Quiz</button>
+
+            </form>
+
+	<div id="result"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h2>CareerBridge</h2>
+
+        <p>Discover your interests. Develop your skills. Build your future.</p>
+
+        <p>© 2026 CareerBridge. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
